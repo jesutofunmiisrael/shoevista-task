@@ -18,7 +18,6 @@ import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import Login from "./pages/Login.jsx";
 import SignUp from "./pages/SignUp.jsx";
-
 const router = createBrowserRouter([
   {
     path: '/',
@@ -32,9 +31,12 @@ const router = createBrowserRouter([
       { path: '/shoes/men', element: <Men /> },
       { path: '/shoes/women', element: <Women /> },
       { path: '/shoes/kids', element: <Kids /> },
+
+      // I MADE CHANGES HERE (Added About Us route)
+      { path: '/about', element: <About /> },
+
       { path: '/product-details/:id', element: <ProductDetails /> },
       { path: '/search/:search', element: <SearchResults /> },
-
     ]
   },
 ]);
